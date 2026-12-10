@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIAGO SPORTS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="./static/css/boots.css">
+</head>
+<body>
+    <!-- MENU PRINCIPAL -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger fixed-top">
+    <div class="container-fluid">
+    <a class="navbar-brand" href="./index.html"><img src="./static/img/logo.png" alt="Logo" height="40"> TIAGO SPORTS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="./index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="./index.html#nosotros">NOSOTROS</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="./index.html#ofertas">PRODUCTOS</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="./index.html#contacto">CONTACTO</a></li>
+        <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle text-white" href="#" id="navbarDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">Tu cuenta</a>
+        <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+            <li><a class="dropdown-item" href="./templates/inicio.html">Iniciar Sesion</a></li>
+            <li><a class="dropdown-item" href="./templates/registro.html">Registrarse</a></li>
+        </ul>
+        </li>
+    </ul>
+    </div>
+</div>
+</nav>
+
+<!-- SECCION DE CARRUSEL -->
+<div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://static.vecteezy.com/system/resources/thumbnails/022/539/814/small/soccer-jersey-sport-t-shirt-design-mockup-for-football-club-free-vector.jpg" class="d-block w-100" alt="100">
+    </div>
+    <div class="carousel-item">
+      <img src="https://thumbs.dreamstime.com/b/colecci%C3%B3n-colorida-de-camisetas-f%C3%BAtbol-con-n%C3%BAmeros-y-logotipos-432946336.jpg" class="d-block w-100" alt="100">
+    </div>
+    <div class="carousel-item">
+      <img src="https://www.shutterstock.com/image-vector/tshirt-sport-design-template-soccer-260nw-2771532621.jpg" class="d-block w-100" alt="100">
+    </div>
+  <div class="carousel-item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn7PKwFpmSFMc8vF0YLIAQVrmyqm0VGqrZK9BhWFmsuU2NnPsS-4p1xd0X&s=10" class="d-block w-100" alt="100">
+      </div>
+    </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!-- SECCION NOSOTROS (CARDS) -->
+<section id="nosotros" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Nosotros</h2>
+        <p class="text-center mb-5">En TIAGO SPORTS vendemos camisetas deportivas de calidad para quienes juegan y para quienes alientan.</p>
+        <div class="row">
+            <div class="col-md-4 mb-4"><div class="card h-100 p-3">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdYWnAkw35fOlMsOW1Z9CkXD1RgMDSRGFeHmHcTeozlhGJi_DksAd3XUhq&s=10" class="card-img-top" alt="img1">
+                <div class="card-body"><h5 class="card-title">Camisetas deportivas</h5><p class="card-text">Gran variedad de camisetas para entrenar y jugar.</p></div>
+            </div></div>
+            <div class="col-md-4 mb-4"><div class="card h-100 p-3">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStEztF_3MedM4V7p3RKQhe1YNTsoQL3xG4q99h0WMjww&s=10" class="card-img-top" alt="img1">
+                <div class="card-body"><h5 class="card-title">Personalización</h5><p class="card-text">Tu nombre, número y escudo en la camiseta.</p></div>
+            </div></div>
+            <div class="col-md-4 mb-4"><div class="card h-100 p-3">
+                <img src="https://img.magnific.com/vector-gratis/personal-entrega-motocicletas-concepto-compras_1150-34879.jpg?semt=ais_hybrid&w=740&q=80" class="card-img-top" alt="img1">
+                <div class="card-body"><h5 class="card-title">Domicilios</h5><p class="card-text">Entregamos tu pedido donde estés.</p></div>
+            </div></div>
+        </div>
+    </div>
+</section>
+
+<!-- SECCION DE PRODUCTOS-->
+<div class="container my-5" id="ofertas">
+    <div class="d-flex justify-content-between align-items-center mb-4 border-bottom pb-3">
+        <div>
+            <h2 class="fw-bold mb-0">🔥 Productos Destacados 🔥</h2>
+            <p class="text-muted mb-0">Descuentos exclusivos por tiempo limitado</p>
+        </div>
+    </div>
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <div class="col">
+            <div class="card h-100 border-0 shadow-sm card-oferta">
+                <span class="badge bg-danger badge-descuento rounded-pill">-25% OFF</span>
+                <div class="card-body d-flex flex-column">
+                    <span class="text-uppercase text-muted fw-bold mb-1">Local</span>
+                    <img src="https://www.sportline.com.co/media/catalog/product/i/i/ii1872-683_phsfh001-2000.jpeg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=&canvas=:" class="card-img-top p-3 rounded-4" alt="Barcelona">
+                    <h5 class="card-title fw-bold mb-2">Camiseta de juego local FC Barcelona</h5>
+                    <p class="card-text text-muted small flex-grow-1">Tela liviana que absorbe el sudor. Tallas S a XL.</p>
+                    <div class="mb-3"><span class="precio-anterior d-block">$89.900</span><span class="precio-actual">$67.425</span></div>
+                    <button class="btn btn-primary w-100 fw-bold"><i class="fa-solid fa-cart-plus"></i> Añadir al carrito</button>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100 border-0 shadow-sm card-oferta">
+                <span class="badge bg-warning text-dark badge-descuento rounded-pill">-15% OFF</span>
+                
+                <div class="card-body d-flex flex-column">
+                    <span class="text-uppercase text-muted fw-bold mb-1">Visitante</span>
+                    <img src="https://footsoccerpro.co/wp-content/uploads/2024/05/Maillot-Match-PSG-Exterieur-2024-2025.jpg" class="card-img-top p-3 rounded-4" alt="PSG">
+                    <h5 class="card-title fw-bold mb-2">Camiseta de juego visitante PSG</h5>
+                    <p class="card-text text-muted small flex-grow-1">Ajuste cómodo y escudo bordado. Tallas S a XL.</p>
+                    <div class="mb-3"><span class="precio-anterior d-block">$89.900</span><span class="precio-actual">$76.415</span></div>
+                    <button class="btn btn-primary w-100 fw-bold"><i class="fa-solid fa-cart-plus"></i> Añadir al carrito</button>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100 border-0 shadow-sm card-oferta">
+                <span class="badge bg-danger badge-descuento rounded-pill">-20% OFF</span>
+                <div class="card-body d-flex flex-column">
+                    <span class="text-uppercase text-muted fw-bold mb-1">Entrenamiento</span>
+                    <img src="https://assets.adidas.com/images/w_500,f_auto,q_auto/57a08ab9b4934033acb6061aa748b903_9366/Camiseta_de_Entrenamiento_Tiro_Espana_26_Azul_KA8193_01_laydown.jpg" class="card-img-top p-3 rounded-4" alt="España">
+                    <h5 class="card-title fw-bold mb-2">Camiseta de entrenamiento de España</h5>
+                    <p class="card-text text-muted small flex-grow-1">Ideal para el día a día. Tallas S a XL.</p>
+                    <div class="mb-3"><span class="precio-anterior d-block">$45.900</span><span class="precio-actual">$36.720</span></div>
+                    <button class="btn btn-primary w-100 fw-bold"><i class="fa-solid fa-cart-plus"></i> Añadir al carrito</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- SECCION DE MARCAS DE NUESTROS CLIENTES -->
+<section class="">
+  <div class="container">
+    <h2 class="text-center mb-4">Nuestros Clientes Atendidos</h2>
+    <div class="marquee">
+      <div class="marquee-content d-flex align-items-center">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4lf6WsFxjarF_ReBm5XJiBeqmWmIMiwqI5DUCcJ_Ngg&s=10" alt="Microsoft" class="mx-4" height="180">
+        <img src="https://mir-s3-cdn-cf.behance.net/projects/404/053d20106610895.Y3JvcCwxOTk5LDE1NjQsMCwyMTc.png" alt="Amazon" class="mx-4" height="180">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQypMtwcNyVqlWUi4Md1tvIxFsyPIE501S7SAkQcMSXopTR2ckPeeWIU23&s=10" alt="Apple" class="mx-4" height="180">
+        <img src="https://img.magnific.com/vector-gratis/diseno-plantilla-logo_1195-105.jpg?semt=ais_hybrid&w=740&q=80" alt="Google" class="mx-4" height="180">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO42wnEfyU4XqNXH3Ct8vIvZQleaTBVWeDpW_Z2dMoJw&s=10" alt="Facebook" class="mx-4" height="180">
+        <!-- DUPLCAR IMAGENES PARA EFECTO DE LOOP -->
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4lf6WsFxjarF_ReBm5XJiBeqmWmIMiwqI5DUCcJ_Ngg&s=10" alt="Microsoft" class="mx-4" height="180">
+        <img src="https://mir-s3-cdn-cf.behance.net/projects/404/053d20106610895.Y3JvcCwxOTk5LDE1NjQsMCwyMTc.png" alt="Amazon" class="mx-4" height="180">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQypMtwcNyVqlWUi4Md1tvIxFsyPIE501S7SAkQcMSXopTR2ckPeeWIU23&s=10" alt="Apple" class="mx-4" height="180">
+        <img src="https://img.magnific.com/vector-gratis/diseno-plantilla-logo_1195-105.jpg?semt=ais_hybrid&w=740&q=80" alt="Google" class="mx-4" height="180">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO42wnEfyU4XqNXH3Ct8vIvZQleaTBVWeDpW_Z2dMoJw&s=10" alt="Facebook" class="mx-4" height="180">
+      </div>
+    </div>
+  </div>
+</section>
+<!-- SECCION DE FORMULARIO DE CONTACTO Y MAPA DE UBICACCIÓN  -->
+<section id="contacto" class="contacto" >
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6 mb-4">
+        <h2 class="text-enter mb-4">CONTACTANOS</h2>
+        <form action="">
+          <div class="mb-3">
+            <label for="" class="form label">🔠Nombre:</label>
+            <input type="text" name="" id="" class="form-control" required="required">
+          </div>
+          <div class="mb-3">
+            <label for="" class="form-label">📨CORREO:</label>
+            <input type="email" name="" id="" class="form-control" required="required">
+          </div>
+          <div class="mb-3">
+            <label for="" class="form-label">📩MENSAJE:</label>
+            <textarea name="" id="" rows="10" class="form-control" required="required">
+            </textarea>
+          </div>
+          <center><button class="submit btn bg-primary ">ENVIAR🚀</button></center>
+        </form>
+      </div>
+      <!-- SECCION DE MAPA DE UBICACIÓN -->
+        <div class="col-md-6">
+          <h2 class="mb-3">NUESTRA UBICACIÓN</h2><br>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.139236750625!2d-74.06018815087656!3d4.7458469829660945!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f850a9e63564d%3A0x3a60ae4bd84c5ee7!2sConjunto%20Residencial%20Prados%20De%20Sotavento%20III!5e0!3m2!1ses-419!2sco!4v1795698436344!5m2!1ses-419!2sco" width="600" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
+          </iframe>
+        </div>
+    </div>
+  </div>
+</section>
+
+<!-- PIE DE PAGINA -->
+<footer class="bg-danger py-3">
+  <p class="mb-2">&copy; 2026 TIAGO SPORTS | Todos los derechos reservados</p>
+  <div class="social-icons">
+    <a href="https://www.whatsapp.com/?lang=es" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+    <a href="https://www.instagram.com/?hl=es" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+    <a href="https://www.tiktok.com/es/" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+    <a href="https://www.facebook.com/?locale=es_LA" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+  </div>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="./static/js/formularios.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión - TIAGO SPORTS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="../static/css/inicio.css">
+</head>
+<body>
+    <!-- MENU PRINCIPAL -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger fixed-top">
+    <div class="container-fluid">
+    <a class="navbar-brand" href="../index.html"><img src="../static/img/logo.png" alt="Logo" height="40"> TIAGO SPORTS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="../index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="../index.html#nosotros">NOSOTROS</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="../index.html#ofertas">PRODUCTOS</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="../index.html#contacto">CONTACTO</a></li>
+        <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle text-white" href="#" id="navbarDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">Tu cuenta</a>
+        <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+            <li><a class="dropdown-item" href="../templates/inicio.html">Iniciar Sesion</a></li>
+            <li><a class="dropdown-item" href="../templates/registro.html">Registrarse</a></li>
+        </ul>
+        </li>
+    </ul>
+    </div>
+</div>
+</nav>
+
+<main class="container py-5">
+  <div class="row justify-content-center"><div class="col-md-6 col-lg-5">
+    <div class="caja-form">
+      <div class="text-center mb-3"><img src="../static/img/logo.png" alt="TIAGO SPORTS" height="110"></div>
+      <h1 class="h3 text-center mb-4">INICIO DE SESIÓN</h1>
+      <form id="formLogin" novalidate>
+          <div class="mb-3"><label for="lcorreo" class="form-label">Correo electrónico</label><input type="email" id="lcorreo" class="form-control" placeholder="nombre@correo.com" required></div>
+          <div class="mb-3"><label for="lpassword" class="form-label">Contraseña</label><input type="password" id="lpassword" class="form-control" placeholder="" required></div>
+        <div id="msgLogin" class="mb-3"></div>
+        <button type="submit" class="btn btn-primary w-100">INGRESAR</button>
+      </form>
+      <p class="text-center mt-3 mb-0">¿No tienes una cuenta? <a href="registro.html" style="color: black;">Registrarse</a></p>
+    </div>
+  </div></div>
+</main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="../static/js/formularios.js"></script>
+</body>
+</html>
